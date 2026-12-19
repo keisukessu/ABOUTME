@@ -35,7 +35,8 @@
 .grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
+  /* 36px at 1440px wide; shrinks toward 24px so 3 columns do not get cramped near 900px */
+  gap: clamp(24px, 2.5vw, 36px);
 }
 
 /* ── Card ── */
@@ -72,7 +73,8 @@
 
 .cardImage {
   position: relative;
-  height: 180px;
+  /* Scaled with the narrower card (387px -> 376px at 1440px) to keep the image's shape */
+  height: 175px;
   overflow: hidden;
   background: #f0f0f0;
 }
@@ -215,6 +217,7 @@
 
   .grid {
     grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
   }
 }
 
@@ -225,7 +228,7 @@
 
   .grid {
     grid-template-columns: repeat(2, 1fr);
-    gap: 12px;
+    gap: 20px;
   }
 }
 
@@ -241,11 +244,11 @@
 
   .grid {
     grid-template-columns: repeat(3, 1fr);
-    gap: 6px;
+    gap: 10px;
   }
 
   .cardImage {
-    height: 80px;
+    height: 78px;
   }
 
   .cardInner {
