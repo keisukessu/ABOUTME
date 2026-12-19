@@ -33,9 +33,11 @@
 }
 
 .bannerImg {
-  width: 100%;
+  /* The art is cropped tight; 66% of the column matches the old icon's visual size */
+  width: 66%;
   height: auto;
   display: block;
+  margin: 0 auto;
   object-fit: contain;
 }
 
