@@ -184,6 +184,18 @@
 .dark .card {
   background: #1f1f1f;
   box-shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
+  --card-border: rgba(169, 157, 245, 0.7);
+}
+
+/* Accent frame drawn as an overlay so it adds no size and sits above the photo */
+.card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 1.5px solid var(--card-border, #7c6fe0);
+  border-radius: inherit;
+  pointer-events: none;
+  z-index: 1;
 }
 
 .card:hover {
