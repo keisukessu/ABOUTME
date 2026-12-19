@@ -178,6 +178,12 @@
   background: transparent;
 }
 
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+}
+
 .link {
   display: inline-flex;
   align-items: center;
@@ -185,6 +191,7 @@
   font-size: 12px;
   font-weight: 500;
   color: #999;
+  text-decoration: none;
   transition: color 0.2s;
 }
 
