@@ -17,7 +17,8 @@ export default function About({ isDark }: { isDark: boolean }) {
           <div className={styles.textCol}>
             <p className={styles.greeting}>はじめまして！</p>
             <p className={styles.desc}>
-              Web開発やUnityを使ったVR制作などを行っています。<br />
+              Web開発やUnityを使ったVR開発などを行っています。<br />
+              1年間ワーキングホリデーでオーストラリアに住んでいました。<br />
               今はいろいろ学んで作りたいものを実装できる技術力を身につけれるように取り組んでいます。
             </p>
           </div>
