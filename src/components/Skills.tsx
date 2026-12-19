@@ -76,6 +76,7 @@ const categories: Category[] = [
       { name: 'JavaScript', icon: `${D}/javascript/javascript-original.svg` },
       { name: 'HTML', icon: `${D}/html5/html5-original.svg` },
       { name: 'CSS', icon: `${D}/css3/css3-original.svg` },
+      { name: 'Tailwind CSS', icon: `${D}/tailwindcss/tailwindcss-original.svg` },
       { name: 'React', icon: `${D}/react/react-original.svg` },
       { name: 'Next.js', icon: `${D}/nextjs/nextjs-original.svg`, invertDark: true },
       { name: 'Three.js', icon: `${D}/threejs/threejs-original.svg`, invertDark: true },
@@ -90,7 +91,10 @@ const categories: Category[] = [
     icon: <GearIcon color="#43a047" />,
     techs: [
       { name: 'Python', icon: `${D}/python/python-original.svg` },
+      { name: 'Go', icon: `${D}/go/go-original.svg` },
       { name: 'FastAPI', icon: `${D}/fastapi/fastapi-original.svg` },
+      // Not in devicon: self-hosted copy of vscode-icons file_type_protobuf.svg (CC BY-SA 4.0)
+      { name: 'Protocol\nBuffers', icon: '/icons/protobuf.svg' },
     ],
   },
   {
