@@ -209,6 +209,19 @@
   color: #bbb;
 }
 
+/* Wide PC: all 4 cards in one row so the section fits in one screen (1280x800 and up).
+   The image frame keeps the 387x180 (~2.15:1) shape of the 3-column layout instead of a fixed height. */
+@media (min-width: 1240px) {
+  .grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .cardImage {
+    height: auto;
+    aspect-ratio: 43 / 20;
+  }
+}
+
 /* ── Responsive ── */
 @media (max-width: 900px) {
   .works {
