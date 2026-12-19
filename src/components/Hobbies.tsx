@@ -5,6 +5,7 @@ interface HobbyCard {
   title: string
   desc: React.ReactNode
   image: string
+  imagePosition?: string
 }
 
 const hobbies: HobbyCard[] = [
@@ -32,6 +33,8 @@ const hobbies: HobbyCard[] = [
     title: 'アニメ',
     desc: <>王道系を見ることが多いです。見始めると一気見しちゃいます。</>,
     image: '/images/anime.jpg',
+    // Square image in a wide frame: keep the face (hat to collar) in view
+    imagePosition: 'center 6%',
   },
   {
     title: '競馬',
@@ -53,7 +56,12 @@ export default function Hobbies({ isDark }: { isDark: boolean }) {
           {hobbies.map((h) => (
             <div key={h.title} className={styles.card}>
               <div className={styles.cardImage}>
-                <img src={h.image} alt={h.title} className={styles.cardImg} />
+                <img
+                  src={h.image}
+                  alt={h.title}
+                  className={styles.cardImg}
+                  style={h.imagePosition ? { objectPosition: h.imagePosition } : undefined}
+                />
               </div>
               <div className={styles.cardBody}>
                 <h3 className={styles.cardTitle}>{h.title}</h3>
