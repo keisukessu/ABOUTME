@@ -1,6 +1,7 @@
 import styles from './Skills.module.css'
 
-const D = 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons'
+// Pinned: gh/devicons/devicon@latest exceeds jsDelivr's 50 MB package limit, so uncached files return 403
+const D = 'https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons'
 
 interface Tech {
   name: string
