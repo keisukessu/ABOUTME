@@ -196,8 +196,7 @@
 }
 
 .cardImage {
-  /* Same 4:3 frame on PC and mobile; the images in public/images are pre-cropped to 4:3 (640x480) */
-  aspect-ratio: 4 / 3;
+  height: 155px;
 }
 
 .cardImg {
@@ -298,6 +297,10 @@
   .grid {
     grid-template-columns: repeat(3, 1fr);
     gap: 8px;
+  }
+
+  .cardImage {
+    height: 90px;
   }
 
   .cardBody {

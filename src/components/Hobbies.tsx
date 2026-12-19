@@ -5,6 +5,8 @@ interface HobbyCard {
   title: string
   desc: React.ReactNode
   image: string
+  /** object-position for narrow frames (mobile crops the 2:1 image from the center by default) */
+  imagePosition?: string
 }
 
 const hobbies: HobbyCard[] = [
@@ -17,6 +19,7 @@ const hobbies: HobbyCard[] = [
     title: '筋トレ',
     desc: <>家でダンベルや自重を使って筋トレをしています。</>,
     image: '/images/training.jpg',
+    imagePosition: '85% center',
   },
   {
     title: '旅行',
@@ -37,6 +40,7 @@ const hobbies: HobbyCard[] = [
     title: '競馬',
     desc: <>2022年の有馬記念を見てから競馬が好きになりました。ときどき競馬場に観戦しに行ってます。</>,
     image: '/images/keiba.jpg',
+    imagePosition: '40% center',
   },
 ]
 
@@ -53,7 +57,12 @@ export default function Hobbies({ isDark }: { isDark: boolean }) {
           {hobbies.map((h) => (
             <div key={h.title} className={styles.card}>
               <div className={styles.cardImage}>
-                <img src={h.image} alt={h.title} className={styles.cardImg} />
+                <img
+                  src={h.image}
+                  alt={h.title}
+                  className={styles.cardImg}
+                  style={h.imagePosition ? { objectPosition: h.imagePosition } : undefined}
+                />
               </div>
               <div className={styles.cardBody}>
                 <h3 className={styles.cardTitle}>{h.title}</h3>
