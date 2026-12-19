@@ -174,6 +174,8 @@
 /* ── Card ── */
 .card {
   position: relative;
+  display: flex;
+  flex-direction: column;
   background: #ffffff;
   border-radius: 14px;
   overflow: hidden;
@@ -184,18 +186,6 @@
 .dark .card {
   background: #1f1f1f;
   box-shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
-  --card-border: rgba(169, 157, 245, 0.7);
-}
-
-/* Accent frame drawn as an overlay so it adds no size and sits above the photo */
-.card::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  border: 1.5px solid var(--card-border, #7c6fe0);
-  border-radius: inherit;
-  pointer-events: none;
-  z-index: 1;
 }
 
 .card:hover {
@@ -209,6 +199,7 @@
 
 .cardImage {
   height: 155px;
+  flex-shrink: 0;
 }
 
 .cardImg {
@@ -219,7 +210,20 @@
 }
 
 .cardBody {
+  position: relative;
+  flex: 1;
   padding: 16px 15px 17px;
+}
+
+/* Per-card colored frame around the text area only (color comes from --card-border on the card).
+   Drawn as an overlay so it adds no size; bottom corners follow the card's 14px radius. */
+.cardBody::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 1.5px solid var(--card-border, transparent);
+  border-radius: 0 0 14px 14px;
+  pointer-events: none;
 }
 
 .cardCategory {
