@@ -16,12 +16,6 @@ interface HeroProps {
 export default function Hero({ isDark }: HeroProps) {
   return (
     <section className={`${styles.hero} ${isDark ? styles.dark : ''}`}>
-      {/* Left scroll indicator */}
-      <div className={styles.scrollIndicator}>
-        <span className={styles.scrollText}>SCROLL</span>
-        <div className={styles.scrollLine} />
-      </div>
-
       {/* Left content */}
       <div className={styles.content}>
         <p className={styles.greeting}>Hello,</p>
@@ -48,7 +42,7 @@ export default function Hero({ isDark }: HeroProps) {
           </div>
         </dl>
         <p className={styles.description}>
-          Webエンジニアを志望しています。<br />
+          Webエンジニア志望です。<br />
           大学院進学予定で２９卒です。
         </p>
         <div className={styles.buttons}>
