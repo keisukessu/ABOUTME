@@ -174,8 +174,6 @@
 /* ── Card ── */
 .card {
   position: relative;
-  display: flex;
-  flex-direction: column;
   background: #ffffff;
   border-radius: 14px;
   overflow: hidden;
@@ -199,7 +197,6 @@
 
 .cardImage {
   height: 155px;
-  flex-shrink: 0;
 }
 
 .cardImg {
@@ -210,20 +207,7 @@
 }
 
 .cardBody {
-  position: relative;
-  flex: 1;
   padding: 16px 15px 17px;
-}
-
-/* Per-card colored frame around the text area only (color comes from --card-border on the card).
-   Drawn as an overlay so it adds no size; bottom corners follow the card's 14px radius. */
-.cardBody::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  border: 1.5px solid var(--card-border, transparent);
-  border-radius: 0 0 14px 14px;
-  pointer-events: none;
 }
 
 .cardCategory {
