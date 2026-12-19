@@ -26,16 +26,31 @@ export default function Hero({ isDark }: HeroProps) {
       <div className={styles.content}>
         <p className={styles.greeting}>Hello,</p>
         <h1 className={styles.title}>I'm Keisuke.</h1>
-        <p className={styles.role}>名前：園山佳典<br />職業：立命館大学　情報理工学部　４回生</p>
+        <dl className={styles.profile}>
+          <div className={styles.profileRow}>
+            <dt>名前：</dt>
+            <dd>園山佳典</dd>
+          </div>
+          <div className={styles.profileRow}>
+            <dt>職業：</dt>
+            <dd>立命館大学　情報理工学部　４回生</dd>
+          </div>
+          <div className={styles.profileRow}>
+            <dt>経歴：</dt>
+            <dd>株式会社アルファオメガ　インターン（2026年6月〜）</dd>
+          </div>
+          <div className={styles.profileRow}>
+            <dt>言語：</dt>
+            <dd className={styles.langTags}>
+              <span className={styles.langTag}>日本語</span>
+              <span className={styles.langTag}>英語</span>
+            </dd>
+          </div>
+        </dl>
         <p className={styles.description}>
           Webエンジニアを志望しています。<br />
           大学院進学予定で２９卒です。
         </p>
-        <div className={styles.languages}>
-          <span className={styles.langLabel}>Languages</span>
-          <span className={styles.langTag}>日本語</span>
-          <span className={styles.langTag}>English</span>
-        </div>
         <div className={styles.buttons}>
           <a href="#contact" className={styles.btnSecondary}>
             Contact

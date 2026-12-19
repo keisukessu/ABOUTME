@@ -86,16 +86,34 @@
   color: #f0f0f0;
 }
 
-.role {
+/* Profile (名前・職業・経歴・言語) */
+.profile {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  row-gap: 4px;
   font-size: 16px;
   font-weight: 400;
+  line-height: 1.5;
   color: #555;
   margin-bottom: 20px;
   letter-spacing: 0.01em;
 }
 
-.dark .role {
+.dark .profile {
   color: #888;
+}
+
+.profileRow {
+  display: contents;
+}
+
+.profile dt,
+.profile dd {
+  margin: 0;
+}
+
+.profile dt {
+  white-space: nowrap;
 }
 
 .description {
@@ -109,26 +127,13 @@
   color: #666;
 }
 
-/* Languages */
-.languages {
+/* Languages (言語の行) */
+.langTags {
   display: flex;
   align-items: center;
-  gap: 8px;
-  margin-bottom: 28px;
+  gap: 6px;
   flex-wrap: wrap;
-}
-
-.langLabel {
-  font-size: 11.5px;
-  font-weight: 600;
-  color: #999;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  margin-right: 2px;
-}
-
-.dark .langLabel {
-  color: #666;
+  min-height: 1.5em;
 }
 
 .langTag {
@@ -298,25 +303,18 @@
     font-size: 16px;
   }
 
-  .role {
+  .profile {
     font-size: 9px;
+    row-gap: 2px;
     margin-bottom: 10px;
-    white-space: nowrap;
   }
 
   .description {
     display: none;
   }
 
-  .languages {
-    margin-bottom: 10px;
+  .langTags {
     gap: 4px;
-    flex-wrap: wrap;
-  }
-
-  .langLabel {
-    font-size: 8px;
-    margin-right: 0;
   }
 
   .langTag {
