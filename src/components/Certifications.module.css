@@ -148,12 +148,11 @@
   box-shadow: 0 4px 20px rgba(0,0,0,0.2);
 }
 
-.bullet {
+.badge {
   flex-shrink: 0;
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: #aaa;
+  width: auto;
+  height: 26px;
+  display: block;
 }
 
 .itemContent {
@@ -237,6 +236,10 @@
   .item {
     gap: 12px;
     padding: 14px 12px;
+  }
+
+  .badge {
+    height: 22px;
   }
 
   .itemContent {

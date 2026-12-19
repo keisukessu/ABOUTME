@@ -38,7 +38,7 @@ export default function Certifications({ isDark }: { isDark: boolean }) {
         <ul className={styles.list}>
           {certifications.map((cert) => (
             <li key={cert.name} className={styles.item}>
-              <div className={styles.bullet} />
+              <img src="/images/badge.png" alt="" className={styles.badge} />
               <div className={styles.itemContent}>
                 <span className={styles.itemName}>{cert.name}</span>
                 <span className={styles.itemDate}>{cert.date}</span>
